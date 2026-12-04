@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Demander nos disponibilités | La Ferme du Bien Hêtre</title>
+<meta name="description" content="Envoyez vos dates pour les gîtes Sérénité et Cozy à Saint-Arnoult : Victor vous répond directement, par WhatsApp, SMS ou e-mail.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="La Ferme du Bien Hêtre">
+<meta property="og:title" content="Demander nos disponibilités | La Ferme du Bien Hêtre">
+<meta property="og:description" content="Envoyez vos dates pour les gîtes Sérénité et Cozy à Saint-Arnoult : Victor vous répond directement, par WhatsApp, SMS ou e-mail.">
+<meta name="theme-color" content="#1F3B2D">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<link rel="icon" href="/images/logo-arbre.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil"},{"@type":"ListItem","position":2,"name":"Demander nos disponibilités"}]}</script>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete">
+  <div class="w tete-in">
+    <a class="marque" href="/" aria-label="La Ferme du Bien Hêtre, accueil">
+      <img src="/images/logo-arbre.png" width="240" height="151" alt="">
+      <span>La Ferme du<br>Bien Hêtre</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="/gite-serenite/">Sérénité</a>
+      <a href="/gite-cozy/">Cozy</a>
+      <a href="/alentours/">Alentours</a>
+      <a href="/infos-pratiques/">Infos pratiques</a>
+      <a href="/blog/">Blog</a>
+      <a class="btn nav-cta" href="/contact/">Demander nos disponibilités</a>
+    </nav>
+    <a class="btn btn--petit tete-cta" href="/contact/">Demander nos disponibilités</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span><i aria-hidden="true"></i></button>
+  </div>
+</header>
+
+<main id="contenu">
+
+<div class="page" id="p-contact">
+  <div class="w pt">
+    <h1 tabindex="-1">Demander nos disponibilités</h1>
+    <p class="lead">Indiquez vos dates&nbsp;: le site prépare votre message et vous l'envoyez à Victor sur WhatsApp. Il vous répond avec la disponibilité et le tarif. Une demande n'est pas une réservation&nbsp;: rien n'est bloqué ni payé à cette étape.</p>
+  </div>
+  <div class="w sec dem-g" style="padding-top:clamp(40px,5vw,72px)">
+    <div class="dem-form">
+      <form id="demande" novalidate>
+        <fieldset><legend>Quel gîte&nbsp;?</legend>
+          <div class="choix">
+            <label><input type="radio" name="gite" id="g-serenite" value="Sérénité"><span class="c"><img src="/images/ser-salon-240.webp" width="240" height="160" alt="" loading="lazy" decoding="async">Sérénité</span></label>
+            <label><input type="radio" name="gite" id="g-cozy" value="Cozy"><span class="c"><img src="/images/cozy-cheminee-240.webp" width="240" height="320" alt="" style="object-position:50% 70%" loading="lazy" decoding="async">Cozy</span></label>
+            <label><input type="radio" name="gite" id="g-deux" value="Les deux gîtes"><span class="c"><span class="mi"><img src="/images/ser-salon-240.webp" width="240" height="160" alt="" loading="lazy" decoding="async"><img src="/images/cozy-cheminee-240.webp" width="240" height="320" alt="" style="object-position:50% 70%" loading="lazy" decoding="async"></span><span>Les deux<small>jusqu'à 8&nbsp;personnes</small></span></span></label>
+            <label><input type="radio" name="gite" id="g-libre" value="Peu importe" checked><span class="c"><span class="vide"><img src="/images/logo-arbre.png" width="240" height="151" alt="" loading="lazy"></span><span>Peu importe<small>selon les dates libres</small></span></span></label>
+          </div>
+        </fieldset>
+        <div class="r2">
+          <div><label class="t" for="arrivee">Arrivée</label><input type="date" id="arrivee" required></div>
+          <div><label class="t" for="depart">Départ</label><input type="date" id="depart" required></div>
+        </div>
+        <div class="r2">
+          <div><label class="t" for="adultes">Adultes</label><input type="number" id="adultes" min="1" max="8" value="2" inputmode="numeric" required></div>
+          <div><label class="t" for="enfants">Enfants</label><input type="number" id="enfants" min="0" max="7" value="0" inputmode="numeric"></div>
+        </div>
+        <label class="case" for="animal"><input type="checkbox" id="animal"> Nous venons avec un animal</label>
+        <div><label class="t" for="prenom">Votre prénom et nom</label><input type="text" id="prenom" autocomplete="name" maxlength="80" required></div>
+        <div><label class="t" for="mot">Un mot pour Victor <span class="mini">(facultatif)</span></label><textarea id="mot" maxlength="600"></textarea></div>
+        <p class="erreur" id="erreur" role="alert" hidden></p>
+        <div class="pile" style="gap:14px"><button class="btn" type="submit">Préparer ma demande</button>
+        <p class="mini">Ce formulaire n'enregistre rien et n'envoie rien tout seul&nbsp;: votre message reste sur votre appareil jusqu'à ce que vous l'envoyiez vous-même.</p></div>
+      </form>
+      <div class="pret" id="pret" hidden tabindex="-1">
+        <h2>Votre demande est prête</h2>
+        <pre id="apercu"></pre>
+        <div class="actions">
+          <a class="btn" id="wa" href="https://wa.me/33617158635" target="_blank" rel="noopener">Envoyer sur WhatsApp<span class="hors"> (nouvel onglet)</span></a>
+          <button class="btn btn--contour" type="button" id="copier">Copier le message</button>
+        </div>
+        <p class="mini" id="copie-etat" role="status">WhatsApp s'ouvre dans un nouvel onglet avec le message déjà écrit&nbsp;: il part quand vous appuyez sur Envoyer. Sans WhatsApp, copiez le message et envoyez-le par SMS au 06&nbsp;17&nbsp;15&nbsp;86&nbsp;35.</p>
+      </div>
+    </div>
+    <aside class="coord sombre" aria-label="Coordonnées">
+      <h2>Ou directement</h2>
+      <dl>
+        <div><dt>Victor, votre hôte. Appel, SMS ou WhatsApp</dt><dd class="tel">06 17 15 86 35</dd></div>
+        <div><dt>Adresse</dt><dd>21 impasse du Chaumier<br>76490 Saint-Arnoult, Normandie</dd></div>
+      </dl>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=21+impasse+du+Chaumier+76490+Saint-Arnoult" target="_blank" rel="noopener">Voir l'itinéraire<span class="hors"> (nouvel onglet)</span></a>
+      <div class="coord-res">
+        <h3>Réserver en ligne</h3>
+        <p class="mini">Réservation confirmée et paiement sécurisé sur Gîtes de France.</p>
+        <p style="display:flex;gap:24px"><a class="lien" href="https://www.gites-de-france.com/fr/normandie/seine-maritime/gites-de-francer-gite-du-chaumier-serenite-76g5156" target="_blank" rel="noopener">Sérénité</a><a class="lien" href="https://www.gites-de-france.com/fr/normandie/seine-maritime/gites-de-francer-gite-du-chaumier-cozy-76g5155" target="_blank" rel="noopener">Cozy</a></p>
+      </div>
+    </aside>
+  </div>
+</div>
+
+</main>
+
+<footer class="pied sombre">
+  <div class="w pied-g pied-cinq">
+    <div><img src="/images/logo-complet.png" width="520" height="581" alt="La Ferme du Bien Hêtre, gîtes au cœur de la nature, Rives-en-Seine" loading="lazy"></div>
+    <div><h3>Les gîtes</h3><ul><li><a href="/gite-serenite/">Gîte Sérénité</a></li><li><a href="/gite-cozy/">Gîte Cozy</a></li><li><a href="/cozy-ou-serenite/">Cozy ou Sérénité ?</a></li><li><a href="/ferme-entiere-8-personnes/">La ferme entière, à huit</a></li><li><a href="/sejour-professionnel/">Séjour professionnel</a></li><li><a href="/contact/">Disponibilités</a></li></ul></div>
+    <div><h3>Séjourner près de</h3><ul><li><a href="/gite-caudebec-en-caux-rives-en-seine/">Caudebec-en-Caux</a></li><li><a href="/gite-pres-de-yvetot/">Yvetot</a></li><li><a href="/gite-pres-de-lillebonne-port-jerome/">Lillebonne et Port-Jérôme</a></li><li><a href="/gite-pres-de-jumieges/">Jumièges</a></li><li><a href="/gite-pres-de-fecamp/">Fécamp</a></li><li><a href="/gite-pres-d-etretat/">Étretat</a></li><li><a href="/gite-pres-du-havre/">Le Havre</a></li><li><a href="/gite-pres-de-rouen/">Rouen</a></li></ul></div>
+    <div><h3>Préparer</h3><ul><li><a href="/alentours/">Autour de la ferme</a></li><li><a href="/infos-pratiques/">Infos pratiques</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+    <div><h3>Nous trouver</h3><p>21 impasse du Chaumier<br>76490 Saint-Arnoult, Normandie</p><p style="margin-top:12px"><a href="tel:+33617158635">06 17 15 86 35</a><br><a href="mailto:fermedubienhetre@gmail.com">fermedubienhetre@gmail.com</a></p><p style="margin-top:12px">Classés 3&nbsp;épis Gîtes de France. Aux portes du Parc naturel régional des Boucles de la Seine Normande.</p></div>
+  </div>
+</footer>
+
+<div class="barre" id="barre"><b id="barre-nom" hidden></b><a class="btn" id="barre-btn" href="/contact/">Demander nos disponibilités</a></div>
+
+<dialog id="visionneuse" aria-label="Photo en grand">
+  <div class="vis">
+    <div class="vis-haut"><span id="vis-compte"></span><button type="button" id="vis-fermer">Fermer</button></div>
+    <div class="vis-sc" id="vis-sc"><img alt="" draggable="false"><img alt="" draggable="false"></div>
+    <div class="vis-bas"><button type="button" id="vis-prec">Précédente</button><p id="vis-leg" aria-live="polite"></p><button type="button" id="vis-suiv">Suivante</button></div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+  var racine=document.documentElement;
+  function mq(q){return !!(window.matchMedia&&matchMedia(q).matches);}
+  function tous(s,r){return [].slice.call((r||document).querySelectorAll(s));}
+  var calme=mq("(prefers-reduced-motion: reduce)");
+  var eco=!!(navigator.connection&&navigator.connection.saveData);
+
+  /* Visionneuse : fondu et glissement entre les photos, balayage au doigt, flèches du clavier */
+  var dlg=document.getElementById("visionneuse"),sc=document.getElementById("vis-sc"),vims=sc.querySelectorAll("img"),actif=0,serie=[],index=0;
+  function montrer(i,sens){
+    index=(i+serie.length)%serie.length;
+    var p=serie[index],neuf=vims[1-actif],vieux=vims[actif];
+    neuf.style.transition="none";neuf.style.transform=sens&&!calme?"translateX("+(sens*36)+"px)":"none";
+    neuf.sizes="100vw";if(p.set)neuf.srcset=p.set;else neuf.removeAttribute("srcset");
+    neuf.src=p.src;neuf.alt=p.alt;void neuf.offsetWidth;neuf.style.transition="";
+    neuf.classList.add("on");neuf.style.transform="none";
+    vieux.classList.remove("on");if(sens&&!calme)vieux.style.transform="translateX("+(-sens*36)+"px)";
+    actif=1-actif;
+    document.getElementById("vis-leg").textContent=p.leg||p.alt;
+    document.getElementById("vis-compte").textContent=(index+1)+" / "+serie.length;
+  }
+  function ouvrir(liste,i){
+    if(!liste.length)return;
+    serie=liste;vims[0].classList.remove("on");vims[1].classList.remove("on");montrer(i,0);
+    if(dlg.showModal&&!dlg.open)dlg.showModal();
+  }
+  document.getElementById("vis-fermer").onclick=function(){dlg.close();};
+  document.getElementById("vis-prec").onclick=function(){montrer(index-1,-1);};
+  document.getElementById("vis-suiv").onclick=function(){montrer(index+1,1);};
+  dlg.addEventListener("keydown",function(e){if(e.key==="ArrowLeft")montrer(index-1,-1);if(e.key==="ArrowRight")montrer(index+1,1);});
+  dlg.addEventListener("click",function(e){if(e.target===dlg||e.target.classList.contains("vis")||e.target===sc)dlg.close();});
+  var gx=null;
+  sc.addEventListener("pointerdown",function(e){gx=e.clientX;});
+  sc.addEventListener("pointerup",function(e){if(gx==null)return;var d=e.clientX-gx;gx=null;if(Math.abs(d)>44)montrer(index+(d<0?1:-1),d<0?1:-1);});
+  sc.addEventListener("pointercancel",function(){gx=null;});
+
+  /* Photos agrandissables des pages : la série se lit dans la page, dans l'ordre */
+  document.addEventListener("click",function(e){
+    var b=e.target.closest(".zoom");if(!b)return;
+    var page=b.closest(".page")||document,groupe=tous('.zoom[data-serie="'+b.dataset.serie+'"]',page);
+    ouvrir(groupe.map(function(z){
+      var im=z.querySelector("img"),f=z.closest("figure"),c=f&&f.querySelector("figcaption");
+      return {set:im.getAttribute("srcset"),src:im.currentSrc||im.src,alt:im.alt,leg:c?c.textContent.trim():im.alt};
+    }),groupe.indexOf(b));
+  });
+
+  /* Explorateurs de pièces : on choisit une pièce, la grande photo change */
+  var survol=mq("(hover: hover) and (pointer: fine)");
+  tous(".expl").forEach(function(x){
+    var liste=x.querySelector("[role=tablist]"),tabs=tous("[role=tab]",x),vue=x.querySelector(".expl-vue"),im=vue.querySelectorAll("img"),
+        leg=x.querySelector(".expl-leg"),cpt=x.querySelector(".expl-cpt"),cur=0,a=0,jeton=0,tailles=im[0].getAttribute("sizes")||"100vw",glisse=false;
+    function charger(i){var t=tabs[(i+tabs.length)%tabs.length];if(t._pre||eco)return;t._pre=new Image();t._pre.sizes=tailles;t._pre.srcset=t.dataset.set;}
+    function voir(i,foc){
+      i=(i+tabs.length)%tabs.length;
+      var t=tabs[i];
+      if(foc)t.focus({preventScroll:true});
+      if(i===cur)return;
+      var n=im[1-a],v=im[a],j=++jeton;
+      tabs.forEach(function(b,k){b.setAttribute("aria-selected",String(k===i));b.tabIndex=k===i?0:-1;});
+      cur=i;leg.textContent=t.dataset.leg;cpt.textContent=(i+1)+" / "+tabs.length;
+      n.sizes=tailles;n.srcset=t.dataset.set;n.src=t.dataset.src;n.alt=t.dataset.alt;
+      function bascule(){if(j!==jeton)return;n.classList.add("on");v.classList.remove("on");a=1-a;charger(cur+1);}
+      if(n.decode)n.decode().then(bascule,bascule);else bascule();
+      if(liste.scrollWidth>liste.clientWidth+4){
+        var d=t.getBoundingClientRect().left-liste.getBoundingClientRect().left+liste.scrollLeft-(liste.clientWidth-t.offsetWidth)/2;
+        liste.scrollTo({left:d,behavior:calme?"auto":"smooth"});
+      }
+    }
+    tabs.forEach(function(b,k){
+      b.addEventListener("click",function(){voir(k);});
+      b.addEventListener("pointerenter",function(){charger(k);});
+      b.addEventListener("focus",function(){charger(k);});
+      if(survol){var h;b.addEventListener("pointerenter",function(){h=setTimeout(function(){voir(k);},150);});b.addEventListener("pointerleave",function(){clearTimeout(h);});}
+    });
+    liste.addEventListener("keydown",function(e){
+      var k={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];
+      if(k){e.preventDefault();voir(cur+k,true);}
+      else if(e.key==="Home"){e.preventDefault();voir(0,true);}
+      else if(e.key==="End"){e.preventDefault();voir(tabs.length-1,true);}
+    });
+    tous("[data-pas]",vue).forEach(function(b){b.addEventListener("click",function(){voir(cur+(+b.dataset.pas));});});
+    var px=null,py=0;
+    vue.addEventListener("pointerdown",function(e){if(e.target.closest("[data-pas]"))return;px=e.clientX;py=e.clientY;});
+    vue.addEventListener("pointerup",function(e){
+      if(px==null)return;var dx=e.clientX-px,dy=e.clientY-py;px=null;
+      if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){glisse=true;setTimeout(function(){glisse=false;},80);voir(cur+(dx<0?1:-1));}
+    });
+    vue.addEventListener("pointercancel",function(){px=null;});
+    x.querySelector(".expl-agr").addEventListener("click",function(){
+      if(glisse)return;
+      ouvrir(tabs.map(function(t){return {set:t.dataset.set,src:t.dataset.src,alt:t.dataset.alt,leg:(t.getAttribute("aria-label")||t.textContent.trim())+". "+t.dataset.leg};}),cur);
+    });
+    if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){charger(1);io.disconnect();}},{rootMargin:"200px"});io.observe(vue);}
+  });
+
+  /* Navigation entre pages */
+  var tete=document.querySelector(".tete"),nav=document.getElementById("nav"),burger=document.querySelector(".burger"),premier=true;
+  var barre=document.getElementById("barre"),bNom=document.getElementById("barre-nom"),bBtn=document.getElementById("barre-btn");
+  function courante(){return document.querySelector(".page");}
+  function etat(){
+    var p=courante(),id=p?p.id.slice(2):"",ouvert=nav.classList.contains("ouvert");
+    tete.classList.toggle("claire",!!p&&p.hasAttribute("data-immersif")&&window.scrollY<60&&!ouvert);
+    var seuil=id==="accueil"?window.innerHeight*.7:300,butoir=(p&&p.querySelector(".fin-bloc"))||document.querySelector(".pied");
+    var fin=butoir.getBoundingClientRect().top<window.innerHeight-90;
+    barre.classList.toggle("vue",id!=="contact"&&window.scrollY>seuil&&!fin&&!ouvert);
+  }
+  function majBarre(p){
+    var nom=p.dataset.barre;
+    bNom.hidden=!nom;bNom.textContent="";
+    if(nom){bNom.appendChild(document.createTextNode(nom));var s=document.createElement("small");s.textContent=p.dataset.barrePrix||"";bNom.appendChild(s);bBtn.textContent="Demander des dates";bBtn.dataset.gite=nom;bBtn.href="/contact/?gite="+encodeURIComponent(nom);}
+    else{bBtn.textContent="Demander nos disponibilités";delete bBtn.dataset.gite;}
+  }
+  function menu(o){
+    nav.classList.toggle("ouvert",o);burger.setAttribute("aria-expanded",String(o));burger.firstElementChild.textContent=o?"Fermer":"Menu";
+    document.body.style.overflow=o?"hidden":"";etat();
+  }
+  function aller(){
+    var page=courante();if(!page)return;
+    menu(false);majBarre(page);etat();premier=false;
+  }
+  window.addEventListener("hashchange",aller);
+  window.addEventListener("scroll",etat,{passive:true});
+  window.addEventListener("resize",etat);
+  burger.addEventListener("click",function(){menu(!nav.classList.contains("ouvert"));});
+  nav.addEventListener("click",function(e){if(e.target.closest("a"))menu(false);});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&nav.classList.contains("ouvert")){menu(false);burger.focus();}});
+  document.addEventListener("click",function(e){
+    var a=e.target.closest("a[data-gite]");
+    if(a){var r=document.querySelector('input[name="gite"][value="'+a.dataset.gite+'"]');if(r)r.checked=true;}
+  });
+
+  /* Films : boucles lentes et muettes, chargées à l'approche, mises en pause hors de l'écran, avec un bouton de pause. Sinon la photo reste. */
+  function source(v){return v.canPlayType('video/mp4; codecs="avc1.640028"')?v.dataset.mp4:v.canPlayType('video/webm; codecs="vp9"')?v.dataset.webm:"";}
+  function jouer(v){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+  function film(v,btn,marge){
+    var src=!calme&&!eco&&"IntersectionObserver" in window?source(v):"";
+    if(!src){v.remove();return;}
+    var charge=false,arret=false;
+    function lib(){btn.textContent=v.paused?"Relancer le film":"Mettre le film en pause";}
+    v.addEventListener("error",function(){v.remove();btn.hidden=true;});
+    v.addEventListener("playing",function(){v.classList.add("joue");btn.hidden=false;lib();});
+    v.addEventListener("pause",lib);
+    btn.addEventListener("click",function(){arret=!v.paused;if(arret)v.pause();else jouer(v);});
+    new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting&&!charge){charge=true;v.src=src;}
+      if(e.isIntersecting&&!arret)jouer(v);else if(!e.isIntersecting&&charge)v.pause();
+    });},{rootMargin:marge}).observe(v);
+  }
+  var fo=document.getElementById("film-ouv");
+  if(fo){if(mq("(max-aspect-ratio: 4/5)")){fo.dataset.mp4=fo.dataset.mp4P;fo.dataset.webm=fo.dataset.webmP;}
+  film(fo,document.getElementById("pause-ouv"),"0px");}
+  var fc=document.getElementById("film-chevres");
+  if(fc)film(fc,fc.parentNode.querySelector(".film-pause"),"160px");
+
+  /* Notes de travail */
+
+  /* Demande de disponibilités : rien n'est envoyé ni stocké, le message est construit en texte brut */
+  var f=document.getElementById("demande"),err=document.getElementById("erreur"),pret=document.getElementById("pret");
+  var arr=document.getElementById("arrivee"),dep=document.getElementById("depart");
+  function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+  var auj=new Date();
+  function lier(a,b){
+    a.min=iso(auj);b.min=iso(new Date(auj.getTime()+864e5));
+    a.addEventListener("change",function(){if(a.value){var d=new Date(a.value+"T12:00:00");d.setDate(d.getDate()+1);b.min=iso(d);if(b.value&&b.value<=a.value)b.value="";}});
+  }
+  var aa=document.getElementById("a-arrivee"),ad2=document.getElementById("a-depart");
+  if(aa&&ad2){
+    lier(aa,ad2);
+    document.getElementById("amorce").addEventListener("submit",function(e){
+      e.preventDefault();var q=[];
+      if(aa.value)q.push("arrivee="+aa.value);
+      if(ad2.value&&(!aa.value||ad2.value>aa.value))q.push("depart="+ad2.value);
+      location.href="/contact/"+(q.length?"?"+q.join("&"):"");
+    });
+  }
+  if(f){
+  lier(arr,dep);
+  (function(){
+    var p=new URLSearchParams(location.search),dv=/^\d{4}-\d{2}-\d{2}$/,pa=p.get("arrivee"),pd=p.get("depart"),pg=p.get("gite");
+    if(pa&&dv.test(pa)&&pa>=iso(auj)){arr.value=pa;arr.dispatchEvent(new Event("change"));}
+    if(pd&&dv.test(pd)&&(!arr.value||pd>arr.value))dep.value=pd;
+    if(pg)tous('input[name="gite"]').forEach(function(r){if(r.value===pg)r.checked=true;});
+  })();
+  function fr(v){var d=new Date(v+"T12:00:00");return d.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});}
+  function net(s){return String(s).replace(/[\u0000-\u001F\u007F<>]/g," ").replace(/\s+/g," ").trim();}
+  f.addEventListener("input",function(){pret.hidden=true;});
+  f.addEventListener("submit",function(e){
+    e.preventDefault();err.hidden=true;
+    var gite=(f.querySelector('input[name="gite"]:checked')||{}).value||"Peu importe";
+    var ad=parseInt(document.getElementById("adultes").value,10),en=parseInt(document.getElementById("enfants").value,10)||0;
+    var nom=net(document.getElementById("prenom").value).slice(0,80),mot=net(document.getElementById("mot").value).slice(0,600);
+    var max=gite==="Les deux gîtes"?8:4,m="",champ=null;
+    if(!arr.value||!dep.value){m="Indiquez vos dates d'arrivée et de départ.";champ=arr.value?dep:arr;}
+    else if(arr.value<iso(auj)){m="La date d'arrivée est déjà passée.";champ=arr;}
+    else if(dep.value<=arr.value){m="Le départ doit être après l'arrivée.";champ=dep;}
+    else if(!(ad>=1)){m="Indiquez au moins un adulte.";champ=document.getElementById("adultes");}
+    else if(ad+en>max&&gite!=="Peu importe"){m=gite==="Les deux gîtes"?"Les deux gîtes accueillent huit personnes au maximum.":"Un gîte accueille quatre personnes. À partir de cinq, choisissez « Les deux ».";champ=document.getElementById("adultes");}
+    else if(ad+en>8){m="La ferme accueille huit personnes au maximum, dans les deux gîtes.";champ=document.getElementById("adultes");}
+    else if(nom.length<2){m="Indiquez votre nom pour que Victor sache à qui répondre.";champ=document.getElementById("prenom");}
+    if(m){err.textContent=m;err.hidden=false;pret.hidden=true;if(champ)champ.focus();return;}
+    var nuits=Math.round((new Date(dep.value+"T12:00:00")-new Date(arr.value+"T12:00:00"))/864e5);
+    var t="Bonjour Victor,\nJe souhaite connaître vos disponibilités à La Ferme du Bien Hêtre.\n\n"+
+      "Gîte : "+gite+"\nArrivée : "+fr(arr.value)+"\nDépart : "+fr(dep.value)+" ("+nuits+(nuits>1?" nuits":" nuit")+")\n"+
+      "Voyageurs : "+ad+(ad>1?" adultes":" adulte")+(en?", "+en+(en>1?" enfants":" enfant"):"")+(document.getElementById("animal").checked?"\nNous venons avec un animal.":"")+
+      (mot?"\n\n"+mot:"")+"\n\n"+nom;
+    document.getElementById("apercu").textContent=t;
+    document.getElementById("wa").href="https://wa.me/33617158635?text="+encodeURIComponent(t);
+    pret.hidden=false;pret.focus();pret.scrollIntoView({block:"nearest"});
+  });
+  document.getElementById("copier").addEventListener("click",function(){
+    var t=document.getElementById("apercu").textContent,s=document.getElementById("copie-etat");
+    function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById("apercu"));var x=getSelection();x.removeAllRanges();x.addRange(r);s.textContent="Le message est sélectionné : copiez-le avec votre appareil, puis collez-le dans un SMS au 06 17 15 86 35.";}
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){s.textContent="Message copié. Collez-le dans un SMS ou un message WhatsApp au 06 17 15 86 35.";},sel);else sel();
+  });
+
+  }
+  aller();
+})();
+
+</script>
+</body>
+</html>
